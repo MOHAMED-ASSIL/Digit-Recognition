@@ -1,0 +1,9 @@
+# Python environment and cache
+.venv/
+__pycache__/
+
+# MNIST dataset (downloaded automatically)
+data/
+
+# Personal study notes
+GUIDE.md
