@@ -15,7 +15,7 @@ When the model is at least 80% confident, it answers 99.4% of the test images an
 
 ![Confusion matrix on the test set](results/confusion_matrix.png)
 
-Most of the 35 mistakes are digits that are hard to read even for a person: see [the full list](results/errors.png).
+Many of the 35 mistakes are digits that are hard to read even for a person: see [the full list](results/errors.png).
 
 ## How it works
 
